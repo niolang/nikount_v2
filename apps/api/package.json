@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/rate-limit": "^11.3.0",
     "@nikount/contracts": "workspace:*",
     "@nikount/core": "workspace:*",
     "drizzle-orm": "^0.45.4",
