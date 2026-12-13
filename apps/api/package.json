@@ -19,7 +19,7 @@
     "e2e:server": "tsx --conditions=@nikount/source test/e2e-server.ts"
   },
   "dependencies": {
-    "@fastify/helmet": "^13.2.0",
+    "@fastify/helmet": "^13.2.1",
     "@fastify/rate-limit": "^11.2.2",
     "@nikount/contracts": "workspace:*",
     "@nikount/core": "workspace:*",
